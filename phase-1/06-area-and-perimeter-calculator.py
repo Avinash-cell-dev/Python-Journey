@@ -17,6 +17,6 @@ elif choice == 3:
   length = float(input("Enter length: "))
   breadth = float(input("Enter breadth: "))
   print("Area: ", length * breadth)
-  print("Perimeter: ", 2 * (length * breadth))
+  print("Perimeter: ", 2 * (length + breadth))
 else:
   print("Input a number between 1-3")
